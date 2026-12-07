@@ -1,17 +1,15 @@
 # K67 Phenomenology
 
-This University of Houston studio project uses the modular K67 kiosk to study spatial perception. Physical models, drawings, and Unity scenes document how the same kiosk changes as a visitor moves through it.
+The University of Houston studio used the modular K67 kiosk to study how visitors hear, see, and move through a small space.
 
 ![Axonometric edges of the K67 tunnel module, projected from the original six-layer Rhino print model.](images/kiosk-tunnel.svg)
 
-The portfolio connects each sensory study to the kiosk drawings and the installation. Its VR and model-assembly sequences provide a reference for identifying revisions of the studio geometry.
+[Headset recording · talk tube](https://video.wixstatic.com/video/8c6b75_70a721a40183460bae209eba9ec551c4/file) · [Silhouette screen](https://video.wixstatic.com/video/8c6b75_b75a2073b9d04df8af3525c4c10e4376/file)
+
+## Unity
+
+[Download the project](downloads/k67-unity-source.zip), extract it, and open the folder in Unity Hub with **2021.2.9f1**. `Assets/Scenes/SampleScene.unity` is the build scene. `Assets/MIdterm model.unity` is the earlier pinup. The archive includes seven kiosk and sensory-study models. The scenes also reference separate campus models, audio, and presentation media.
+
+[Portfolio](https://www.rodrigogallardo.com/reinventingk67)
 
 **Team** · Rodrigo Gallardo, Allan Perez, Andrew Medina, and Sara Romero.
-
-[Illustrated project on Rodrigo Gallardo’s portfolio](https://www.rodrigogallardo.com/reinventingk67)
-
-## K67 Unity source
-
-Unity **2021.2.9f1**. The project contains two original scenes, seven kiosk and sensory-study FBX models, their Unity metadata, the package lock, and XR settings. The build settings select `Assets/Scenes/SampleScene.unity`. Open `Assets/MIdterm model.unity` to inspect the earlier pinup. The source notes in the ZIP identify the campus models, sample packages, audio, and presentation media that the archived scenes reference separately.
-
-[Download the source archive](downloads/k67-unity-source.zip)
